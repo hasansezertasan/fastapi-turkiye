@@ -1,5 +1,5 @@
 [tools]
-uv = "0.13.9"
+uv = "0.13.13"
 prek = "0.6.0"
 
 [tasks.lint]
